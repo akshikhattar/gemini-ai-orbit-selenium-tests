@@ -19,7 +19,7 @@ public class LoginSteps {
     public void validLogin() {
         driver.findElement(By.id("username")).sendKeys("GeminiUser");
         driver.findElement(By.id("password")).sendKeys("Password1234");
-        driver.findElement(By.tagName("button")).click();
+        driver.findElement(By.xpath("//button[type()='Login'")).click();
     }
 
     @When("user enters invalid username and valid password")
